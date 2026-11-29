@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07080a">
+<title>VELOCITY — MOTOR CO. · 911 GT3 RS</title>
+<meta name="description" content="A cinematic Porsche 911 GT3 RS journey across an impossible stunt circuit.">
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<canvas id="scene" aria-label="3D Porsche 911 GT3 RS on a stunt circuit"></canvas>
+<div class="vignette"></div>
+
+<header class="hud-top">
+  <div class="brand">VELOCITY <span>MOTOR CO.</span></div>
+  <div class="hud-controls">
+    <button id="motion" type="button" aria-pressed="true">Motion: On</button>
+  </div>
+</header>
+
+<div class="progress" aria-hidden="true">
+  <div class="progress-label" id="plabel">01 / Hero</div>
+  <div class="progress-bar"><i id="pfill"></i></div>
+  <div class="progress-pct" id="ppct">000</div>
+</div>
+
+<main id="panels">
+  <article class="panel left" data-i="0">
+    <p class="eyebrow">VELOCITY — MOTOR CO. · Chapter 01</p>
+    <h1>911<br>GT3 RS</h1>
+    <p class="lead">A naturally aspirated flat-six. A circuit that ignores gravity.</p>
+    <p class="hint">Scroll to drive</p>
+  </article>
+
+  <article class="panel right" data-i="1">
+    <p class="eyebrow">Chapter 02 · The Ascent</p>
+    <h2>DEFY THE<br>STRAIGHT LINE.</h2>
+    <p class="lead">Steel, asphalt and altitude. The road climbs away from the ground and never looks back.</p>
+  </article>
+
+  <article class="panel left" data-i="2">
+    <p class="eyebrow">Chapter 03 · The Loop</p>
+    <h2>ONE LINE.<br>360 DEGREES.</h2>
+    <p class="lead">Speed pins the car to the surface. The horizon turns over and the road keeps its promise.</p>
+  </article>
+
+  <article class="panel right" data-i="3">
+    <p class="eyebrow">Chapter 04 · The Corkscrew</p>
+    <h2>ENGINEERED<br>FOR THE EDGE.</h2>
+    <p class="lead">One full roll, held together by tolerance and precision.</p>
+  </article>
+
+  <article class="panel left" data-i="4">
+    <p class="eyebrow">Chapter 05 · The Descent</p>
+    <h2>CONTROL IS<br>EVERYTHING.</h2>
+    <p class="lead">Banked sweepers, an S-section and a long fall back to earth.</p>
+  </article>
+
+  <article class="panel left final" data-i="5">
+    <p class="eyebrow">Chapter 06 · Final Showcase</p>
+    <h2>VELOCITY<br>MOTOR CO.</h2>
+    <ul class="specs">
+      <li><b>525 PS</b><span>4.0 L flat-six</span></li>
+      <li><b>465 Nm</b><span>Peak torque</span></li>
+      <li><b>3.2 s</b><span>0–100 km/h</span></li>
+      <li><b>296 km/h</b><span>Top speed</span></li>
+    </ul>
+    <button id="restart" type="button" class="cta">Return to start</button>
+  </article>
+</main>
+
+<div id="spacer"></div>
+
+<footer class="credit">
+  <span id="modelstatus">Model: loading…</span> ·
+  “Porsche 911 GT3 RS 2023” by CESART1 (CC-BY-4.0, Sketchfab)
+</footer>
+
+<div id="loader" role="status">
+  <div class="loader-inner">
+    <div class="brand big">VELOCITY <span>MOTOR CO.</span></div>
+    <div class="loader-bar"><i id="lfill"></i></div>
+    <p id="ltext">Loading Porsche 911 GT3 RS…</p>
+  </div>
+</div>
+
+<div id="error" hidden>
+  <div class="loader-inner">
+    <h3>Could not start the scene</h3>
+    <p id="errtext"></p>
+  </div>
+</div>
+
+<script type="module" src="./script.js"></script>
+</body>
+</html>
