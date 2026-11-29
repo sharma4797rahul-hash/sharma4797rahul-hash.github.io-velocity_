@@ -51,6 +51,7 @@ h2{font-weight:700;font-size:clamp(34px,5.6vw,92px);line-height:.95;letter-spaci
 /* Loader / error */
 #loader,#error{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;align-items:center;justify-content:center;
   transition:opacity .9s ease;text-align:center}
+#error[hidden]{display:none}
 #loader.done{opacity:0;pointer-events:none}
 .loader-inner{padding:24px;max-width:560px}
 .loader-bar{height:1px;background:var(--line);margin:26px auto 14px;width:min(320px,70vw);position:relative}
