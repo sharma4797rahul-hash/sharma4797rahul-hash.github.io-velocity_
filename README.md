@@ -9,7 +9,7 @@ velocity/
 ├── index.html
 ├── style.css
 ├── script.js
-├── assets/porsche-911-gt3-rs_2023.glb   <- loaded from ./assets/porsche-911-gt3-rs_2023.glb
+├── porsche-911-gt3-rs_2023.glb   <- loaded from ./assets/porsche-911-gt3-rs_2023.glb
 └── README.md
 ```
 
