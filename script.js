@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
-const MODEL_URL = './assets/porsche-911-gt3-rs_2023.glb';
+const MODEL_URL = './porsche-911-gt3-rs_2023.glb';
 const $ = s => document.querySelector(s);
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const sstep = t => { t = clamp(t); return t * t * (3 - 2 * t); };
